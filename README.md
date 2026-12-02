@@ -9,6 +9,10 @@ For me it is normal backend engineering, same standards, same testing.
 
 Remote contractor from Burgas, Bulgaria. Open to new contracts.
 
+#### Certifications
+
+- [Claude Certified Developer - Foundations](https://www.credly.com/badges/60ce8f86-de57-4879-b203-18fc479dd322) - Anthropic, 2026
+
 #### Some public projects
 
 - [claude-pdf2md](https://github.com/skippdot/claude-pdf2md) - PDF to clean Markdown, keeps headings, tables, images and links. Plugin hook for OCR ([claude-pdf2md-ocr](https://github.com/skippdot/claude-pdf2md-ocr))
